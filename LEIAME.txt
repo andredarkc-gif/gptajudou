@@ -1,0 +1,23 @@
+SPEEDRUNNER AI - Forge 1.16.5 - versão 0.5.1
+
+CORREÇÕES DE MOVIMENTAÇÃO
+- A IA agora reconhece que alcançou um waypoint durante o salto, mesmo com os pés acima do nível do bloco.
+- O pulo de corrida só é acionado perto do waypoint e quando há um trecho plano e reto à frente.
+- O destino da fuga de mobs permanece estável até ser alcançado, evitando mudanças constantes de direção.
+- A rota inicial para longe do spawn é mantida até a IA ultrapassar 120 blocos na horizontal.
+- Se não houver progresso durante a fuga inicial, a IA tenta uma nova direção em vez de ficar presa na mesma rota.
+- O limite de tempo que liberava o equipamento mesmo sem alcançar a distância mínima foi removido.
+
+COMPILAR PELO GITHUB
+1. Envie o conteúdo desta pasta para o repositório (incluindo a pasta .github).
+2. Abra a aba Actions e execute/aguarde o workflow "build".
+3. Baixe o artefato "mod" e coloque o .jar na pasta mods do Forge 1.16.5.
+
+O projeto ainda precisa ser compilado e testado no Minecraft. Se a compilação falhar, envie as linhas do erro; se a IA ainda travar, use /speedrunner status para informar o que ela está fazendo e a distância mostrada durante a fuga inicial.
+
+COMANDOS (precisa de cheats/op)
+/speedrunner invocar
+/speedrunner bussola [jogador]
+/speedrunner status
+/speedrunner inventario
+/speedrunner remover
