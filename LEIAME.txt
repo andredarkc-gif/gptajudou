@@ -1,4 +1,4 @@
-SPEEDRUNNER AI - Forge 1.16.5 - versão 0.5.1
+SPEEDRUNNER AI - Forge 1.16.5 - versão 0.6
 
 CORREÇÕES DE MOVIMENTAÇÃO
 - A IA agora reconhece que alcançou um waypoint durante o salto, mesmo com os pés acima do nível do bloco.
@@ -21,3 +21,15 @@ COMANDOS (precisa de cheats/op)
 /speedrunner status
 /speedrunner inventario
 /speedrunner remover
+/speedrunner aprendizado               (estatísticas e últimas partidas)
+/speedrunner aprendizado estrategias
+/speedrunner aprendizado conhecimentos
+/speedrunner aprendizado salvar
+/speedrunner aprendizado perfil <nome>
+/speedrunner aprendizado limpar confirmar
+
+APRENDIZADO (versão 0.6)
+- Memória: .minecraft/config/speedrunnerai/memoria-padrao.tsv (cópia em .bak).
+- Recompensas ajustáveis: config/speedrunnerai/recompensas.properties.
+- Q-learning tabular: escolhe entre estratégias por objetivo e contexto, e atualiza o valor pelo progresso real.
+- Cada /speedrunner invocar conta como uma partida.
